@@ -1,32 +1,47 @@
-### Edward Mutethia
+# Edward Mutethia
 
-**Backend & Infrastructure Engineer**
+### Backend & Infrastructure Engineer
 
-I build backend systems, developer tools, and infrastructure
-with Javascript, Python, and TypeScript, with a focus on Linux,
-networking, cloud-native technologies, and AI-enabled systems.
+I build backend systems, developer tools, and reliable infrastructure.
 
-#### Focus
+My interests sit at the intersection of **backend engineering, Linux systems, networking, distributed systems, and cloud-native technologies**. I work with JavaScript, TypeScript, and Python to develop practical solutions, automate workflows, and build systems that are scalable, maintainable, and reliable.
 
-- Backend Engineering
-- Infrastructure & Systems
-- Networking
-- Distributed Systems
-- DevOps & Cloud
-- AI Engineering & Integration
+I'm also exploring AI engineering, focusing on integrating LLMs and intelligent agents into real-world applications and developer workflows.
 
-#### Technologies
+### Engineering Focus
 
-**Languages:** Javascript · Python · TypeScript
+- **Backend Engineering** — API development, database architecture, and server-side systems.
+- **Infrastructure & Systems** — Linux administration, system configuration, and troubleshooting.
+- **Networking** — Network fundamentals, infrastructure, and connectivity.
+- **Distributed Systems** — Designing reliable services and understanding system architecture.
+- **DevOps & Cloud** — Containerization, orchestration, automation, and deployment.
+- **AI Engineering** — LLM integration, AI agents, and intelligent application development.
 
-**Backend:** PostgreSQL · Redis · REST APIs
+### Technology Stack
 
-**Infrastructure:** Linux · Docker · Kubernetes · GitHub Actions
+| Area | Technologies |
+|---|---|
+| Languages | JavaScript, TypeScript, Python |
+| Backend | Node.js, REST APIs |
+| Databases | PostgreSQL, Redis |
+| Infrastructure | Linux, Docker, Kubernetes |
+| Automation & CI/CD | Bash, GitHub Actions |
+| AI | LLM APIs, AI Agents, AI Integration |
+| Tools | Git, GitHub |
 
-**AI:** LLM APIs · AI Agents · AI Integration
+### GitHub Statistics
 
-<a> 
-    <a href="https://github.com/edwardm-01"><img alt="Edward's Github Stats" src="https://denvercoder1-github-readme-stats.vercel.app/api?username=edwardm-01&show_icons=true&count_private=true&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" height="192px" width="49.5%"/></a>
-  <a href="https://github.com/edwardm-01"><img alt="Edward's Top Languages" src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=edwardm-01&langs_count=8&layout=compact&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" height="192px" width="49.5%"/></a>
-  <br/>
-</a>
+<p align="center">
+  <a href="https://github.com/edwardm-01">
+    <img src="https://denvercoder1-github-readme-stats.vercel.app/api?username=edwardm-01&show_icons=true&count_private=true&theme=react&border_color=30363d&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF" height="180" alt="GitHub statistics"/>
+  </a>
+  <a href="https://github.com/edwardm-01">
+    <img src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=edwardm-01&langs_count=8&layout=compact&theme=react&border_color=30363d&bg_color=0D1117&title_color=58A6FF" height="180" alt="Most used programming languages"/>
+  </a>
+</p>
+
+### What I Believe
+
+> Good engineering is not just about writing code. It's about understanding problems, building reliable systems, and making technology work.
+
+**Building. Learning. Troubleshooting. Improving.**
